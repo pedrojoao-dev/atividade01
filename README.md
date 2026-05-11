@@ -2,4 +2,4 @@ primiro commit
 
 DEV editor
 
-FEAT editor
+FEAT editor; mais eedições
