@@ -4,4 +4,4 @@ DEV editor
 
 FEAT editor; mais eedições
 
-feat-02 ditor, modificação
+feat-02 ditor, modificação, segunda modificação
